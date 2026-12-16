@@ -9,4 +9,4 @@ To view locally, open `index.html` in a browser. It can be hosted as-is on GitHu
 
 Contact: operations@eruditespring.info
 
-Live site (once GitHub Pages is on): https://timithespian.github.io/erudite-spring-website/
+Live site: https://www.eruditespring.info
