@@ -8,3 +8,5 @@ Static website for Erudite Spring Consult Limited.
 To view locally, open `index.html` in a browser. It can be hosted as-is on GitHub Pages, Netlify or any static host.
 
 Contact: operations@eruditespring.info
+
+Live site (once GitHub Pages is on): https://timithespian.github.io/erudite-spring-website/
