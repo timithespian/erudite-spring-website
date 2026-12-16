@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erudite Spring Consult</title>
+<meta name="claude:search" content="A business website for a consultancy that supports children's homes and supported accommodation providers with Ofsted registration applications, inspection readiness, Regulation 44 independent visits, operations management, auditing, policies and training. Visitors read services, the founder and the trainers' qualifications, view associate roles and send an enquiry or application through on-page forms. Bold black, red and gold design with a crowned logo and an illustrated street of homes at dusk.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e10);--ink:light-dark(#141414,#f2f0ec);--soft:light-dark(#555a60,#b5b2ab);--tint:light-dark(#f7f4ee,#18171a);--line:light-dark(#e6e1d6,#2a2a2e);--red:#ff3131;--redd:#d81f22;--gold:#b26b01;--goldl:#e0a63a;--black:#0d0d0f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Arial,Helvetica,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0 0 .5em;font-weight:700}h2{font-size:clamp(30px,4.2vw,44px)}h3{font-size:19px}
+p{margin:0 0 1em;max-width:68ch}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-weight:700;font-size:15px;margin-bottom:14px}
+.eyebrow::before{content:"";width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:12px solid var(--red)}
+.lead{font-size:18.5px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:40px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font:700 16px Arial,Helvetica,sans-serif;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--redd)}
+.btn.line{border-color:currentColor;color:inherit;background:transparent}
+:focus-visible{outline:3px solid var(--goldl);outline-offset:3px}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:#fff;color:#141414;box-shadow:0 1px 0 #e6e1d6}
+header .wrap{display:flex;align-items:center;gap:22px;min-height:78px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand img{height:58px;width:auto;display:block}
+.brand span{font-weight:700;font-size:15px;line-height:1.2}
+.brand small{display:block;font-weight:400;color:#6b6b6b;font-size:12.5px}
+nav{display:flex;gap:22px;font-size:15px;font-weight:700}
+nav a{text-decoration:none;padding:8px 0;border-bottom:2px solid transparent}nav a:hover{border-color:var(--red)}
+header .btn{min-height:44px;padding:0 20px;font-size:15px}
+@media(max-width:980px){nav{display:none}.brand span{display:none}}
+</style>
+<header><div class="wrap">
+<a class="brand" href="#top"><img src="logo.png" alt="Erudite Spring Consult Limited logo"><span>Erudite Spring Consult<small>Children's homes and supported accommodation</small></span></a>
+<nav><a href="#about">About us</a><a href="#services">Services</a><a href="#approach">How we work</a><a href="#founder">Our team</a><a href="#join">Recruitment</a><a href="#contact">Contact us</a></nav>
+<a class="btn red" href="#contact">Contact us</a>
+</div></header>
+
+<style>
+.hero{background:radial-gradient(1200px 600px at 80% 20%,#2a1d0a 0%,transparent 60%),var(--black);color:#fff;padding:0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:30px;align-items:center;min-height:620px;padding-top:40px;padding-bottom:40px}
+.hero h1{font-size:clamp(40px,5.6vw,68px);line-height:1.02;margin-bottom:14px}
+.hero h1 em{font-weight:400;color:#e9e3d6}
+.hero h2{font-size:clamp(20px,2.2vw,26px);font-weight:400;color:#e9e3d6;margin-bottom:18px;line-height:1.3}
+.hero p{color:#bdb8ad;font-size:17.5px}
+.hero .acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.hero .btn.line{color:#fff}
+.hero svg{width:100%;height:auto;display:block}
+.float{animation:bob 6s ease-in-out infinite}.float2{animation:bob 7s ease-in-out infinite reverse}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes glow{50%{opacity:.55}}.win{animation:glow 5s ease-in-out infinite}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:50px}}
+.strip{background:var(--gold);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-top:22px;padding-bottom:22px}
+.strip b{display:block;font-size:26px;line-height:1.1}.strip span{font-size:14px;opacity:.92}
+@media(max-width:720px){.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+<div>
+<div class="eyebrow">Specialist care sector consultancy</div>
+<h1>Erudite Spring <em>Consult Limited</em></h1>
+<h2>Expert support for children's homes and supported accommodation providers</h2>
+<p>From your first Ofsted application to your next inspection, we help providers build safe, well-run homes where children and young people are cared for, listened to and able to thrive.</p>
+<div class="acts"><a class="btn red" href="#services">&#9733; Our services</a><a class="btn line" href="#contact">&#9742; Arrange a call</a></div>
+</div>
+<svg viewBox="0 0 640 520" role="img" aria-label="Illustration of a street of family homes at dusk with warm lit windows, an inspection checklist and a Regulation 44 report floating beside them">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c1406"/><stop offset=".6" stop-color="#5a3305"/><stop offset="1" stop-color="#b26b01"/></linearGradient>
+<linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1b1d"/><stop offset="1" stop-color="#0d0d0f"/></linearGradient>
+<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect x="20" y="20" width="600" height="480" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect x="20" y="20" width="600" height="480" fill="url(#sky)"/>
+<circle cx="430" cy="300" r="170" fill="url(#sun)"/>
+<circle cx="430" cy="300" r="54" fill="#ffcf66"/>
+<g fill="#fff" opacity=".7"><circle cx="90" cy="70" r="1.6"/><circle cx="160" cy="110" r="1.2"/><circle cx="250" cy="60" r="1.5"/><circle cx="560" cy="80" r="1.3"/><circle cx="500" cy="130" r="1"/><circle cx="330" cy="100" r="1.1"/></g>
+<path d="M20 330c80-30 160-40 250-20s170 10 350-30v220H20z" fill="#3a2406" opacity=".7"/>
+<g transform="translate(40 250)">
+<path d="M0 90 70 30l70 60v140H0z" fill="#26201a"/><path d="M-8 96 70 26l78 70" stroke="#ff3131" stroke-width="10" fill="none" stroke-linejoin="round"/>
+<rect class="win" x="18" y="110" width="30" height="30" rx="3" fill="#ffc35a"/><rect class="win" x="92" y="110" width="30" height="30" rx="3" fill="#ffc35a" style="animation-delay:1s"/><rect x="52" y="170" width="36" height="60" rx="3" fill="#0d0d0f"/>
+</g>
+<g transform="translate(190 210)">
+<path d="M0 110 100 30l100 80v160H0z" fill="#f2ede4"/><path d="M-10 118 100 22l110 96" stroke="#141414" stroke-width="12" fill="none" stroke-linejoin="round"/>
+<rect x="148" y="40" width="22" height="50" fill="#f2ede4"/>
+<rect class="win" x="24" y="135" width="40" height="40" rx="4" fill="#ffc35a"/><rect class="win" x="136" y="135" width="40" height="40" rx="4" fill="#ffc35a" style="animation-delay:2s"/><rect class="win" x="80" y="70" width="40" height="34" rx="4" fill="#ffc35a" style="animation-delay:.5s"/>
+<rect x="78" y="196" width="44" height="74" rx="4" fill="#b26b01"/><circle cx="112" cy="234" r="3.5" fill="#ffd27a"/>
+<path d="M60 270h80l12 0" stroke="#d9d2c4" stroke-width="4"/>
+</g>
+<g transform="translate(420 270)">
+<path d="M0 80 75 20l75 60v150H0z" fill="#2c2620"/><path d="M-8 86 75 12l83 74" stroke="#b26b01" stroke-width="10" fill="none" stroke-linejoin="round"/>
+<rect class="win" x="20" y="100" width="32" height="32" rx="3" fill="#ffc35a" style="animation-delay:3s"/><rect x="96" y="100" width="32" height="32" rx="3" fill="#ffc35a" opacity=".5"/><rect x="56" y="160" width="38" height="70" rx="3" fill="#0d0d0f"/>
+</g>
+<g fill="#1f3d18"><circle cx="170" cy="460" r="26"/><circle cx="400" cy="470" r="22"/><circle cx="600" cy="460" r="30"/></g>
+<rect x="20" y="480" width="600" height="40" fill="url(#ground)"/>
+</g>
+<g class="float" transform="translate(452 40)">
+<rect width="164" height="196" rx="16" fill="#fff"/>
+<rect x="56" y="-10" width="52" height="22" rx="7" fill="#ff3131"/>
+<text x="18" y="44" font-family="Arial" font-weight="700" font-size="15" fill="#141414">Inspection ready</text>
+<g stroke="#b26b01" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 72l7 7 13-14"/><path d="M18 108l7 7 13-14"/><path d="M18 144l7 7 13-14"/></g>
+<g fill="#ece5d8"><rect x="50" y="66" width="96" height="10" rx="5"/><rect x="50" y="102" width="80" height="10" rx="5"/><rect x="50" y="138" width="88" height="10" rx="5"/><rect x="18" y="170" width="128" height="10" rx="5"/></g>
+</g>
+<g class="float2" transform="translate(0 40)">
+<rect width="168" height="92" rx="14" fill="#141414" stroke="#b26b01" stroke-width="2"/>
+<path d="M18 22l9 -12 9 12z" fill="#ff3131"/>
+<text x="44" y="30" font-family="Arial" font-weight="700" font-size="14" fill="#fff">Regulation 44</text>
+<text x="18" y="56" font-family="Arial" font-size="12.5" fill="#e0a63a">Monthly visit report</text>
+<rect x="18" y="68" width="132" height="8" rx="4" fill="#2e2b26"/><rect x="18" y="68" width="98" height="8" rx="4" fill="#e0a63a"/>
+</g>
+</svg>
+</div></section>
+<div class="strip"><div class="wrap" id="strip"></div></div>
+
+<style>
+#about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center}
+#about .pic{border-radius:28px;overflow:hidden;background:var(--black)}
+#about .pic svg{display:block;width:100%;height:auto}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.tiles div{background:var(--tint);border-radius:18px;padding:20px 16px;border:1px solid var(--line)}
+.tiles svg{width:40px;height:40px;margin-bottom:8px}.tiles b{display:block;font-size:16px;line-height:1.25}
+.more{color:var(--red);font-weight:700;text-decoration:none}
+@media(max-width:900px){#about .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.tiles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="wrap">
+<div>
+<div class="eyebrow">Get to know us</div>
+<h2>Built by people who run children's homes</h2>
+<p>Welcome to Erudite Spring Consult Limited. We are a Chelmsford-based consultancy supporting children's residential care and supported accommodation providers across Essex, London and Kent. Our trainers and consultants have led Ofsted-registered children's homes, so our advice comes from daily practice, not theory.</p>
+<p>Whether you are opening your first home, preparing for inspection, or need trusted independent oversight, we bring structure, clarity and calm. We write the documents, build the systems and train your team, always keeping children and young people at the centre.</p>
+<a class="more" href="#founder">Meet our team &rarr;</a>
+<div class="tiles" id="tiles"></div>
+</div>
+<div class="pic"><svg viewBox="0 0 520 440" role="img" aria-label="Illustration of a consultant and a home manager reviewing a care plan together at a table, with a window showing a garden">
+<rect width="520" height="440" fill="#f2ede4"/>
+<rect x="290" y="40" width="190" height="150" rx="10" fill="#cfe3c4"/><path d="M290 150c40-30 80-20 110-40s50-10 80 0v80H290z" fill="#7fb069"/><circle cx="440" cy="80" r="18" fill="#ffcf66"/>
+<rect x="290" y="40" width="190" height="150" rx="10" fill="none" stroke="#141414" stroke-width="8"/><path d="M385 40v150M290 115h190" stroke="#141414" stroke-width="5"/>
+<rect x="40" y="60" width="200" height="12" rx="6" fill="#b26b01"/><rect x="40" y="84" width="150" height="12" rx="6" fill="#d9cfbd"/>
+<g transform="translate(64 100)"><path d="M0 40 40 8l40 32v50H0z" fill="#fff" stroke="#141414" stroke-width="5" stroke-linejoin="round"/><path d="M30 60h20v30H30z" fill="#ff3131"/></g>
+<rect x="30" y="300" width="460" height="22" rx="8" fill="#141414"/><rect x="60" y="322" width="16" height="100" fill="#141414"/><rect x="444" y="322" width="16" height="100" fill="#141414"/>
+<g transform="translate(120 170)"><circle cx="40" cy="30" r="28" fill="#6b3f1d"/><path d="M12 30c0-22 56-22 56 0" fill="#141414"/><path d="M0 130c0-50 18-74 40-74s40 24 40 74z" fill="#ff3131"/></g>
+<g transform="translate(330 180)"><circle cx="40" cy="28" r="26" fill="#e0a37a"/><path d="M14 24c4-20 50-22 54 2-10-6-30-8-54-2z" fill="#3b2a1a"/><path d="M0 120c0-46 18-68 40-68s40 22 40 68z" fill="#b26b01"/></g>
+<g transform="translate(200 258)"><rect width="120" height="44" rx="6" fill="#fff" stroke="#141414" stroke-width="3"/><path d="M14 16h60M14 28h80" stroke="#b26b01" stroke-width="5" stroke-linecap="round"/><path d="M96 18l5 5 10-10" stroke="#ff3131" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<rect x="390" y="270" width="26" height="30" rx="4" fill="#fff" stroke="#141414" stroke-width="3"/>
+</svg></div>
+</div></section>
+
+<style>
+#services{background:var(--tint)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:22px;margin-top:36px}
+.card{background:var(--bg);border-radius:22px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.12)}
+.card .top{height:120px;display:grid;place-items:center;position:relative;overflow:hidden}
+.card .top svg{width:62px;height:62px;position:relative}
+.card .body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.card p{font-size:15.5px;color:var(--soft);margin:0 0 14px}
+.card a{margin-top:auto;color:var(--red);font-weight:700;text-decoration:none;font-size:15px}
+.t0{background:#141414}.t1{background:#ff3131}.t2{background:#b26b01}
+.card .top::after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.08);right:-50px;top:-70px}
+</style>
+<section id="services"><div class="wrap">
+<div class="eyebrow">Our services</div>
+<h2>Everything your home needs to be safe, compliant and outstanding</h2>
+<p class="lead">Choose a single piece of work or ongoing support. Every service is shaped around your setting, your children and your team.</p>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<style>
+#offer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
+#offer h3{font-size:22px;margin-bottom:14px}
+.ticks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.ticks li{padding-left:34px;position:relative;font-size:16px}
+.ticks li::before{content:"";position:absolute;left:0;top:3px;width:22px;height:22px;border-radius:50%;background:var(--red)}
+.ticks li::after{content:"";position:absolute;left:7px;top:8px;width:7px;height:11px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.quote{background:var(--black);color:#fff;border-radius:22px;padding:30px}
+.quote p{font-size:20px;line-height:1.45;margin:0 0 14px}
+.quote span{color:var(--goldl);font-weight:700;font-size:15px}
+@media(max-width:900px){#offer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="offer"><div class="wrap">
+<div><h3>Our commitment</h3><ul class="ticks" id="commit"></ul></div>
+<div><h3>Who we support</h3><ul class="ticks" id="whoSup"></ul></div>
+<div class="quote"><p>"Good homes are built on good systems, confident staff and leaders who listen to children. That is what we help providers create."</p><span>Our promise to every provider</span></div>
+</div></section>
+
+<style>
+#approach{background:var(--black);color:#fff}
+#approach .lead{color:#bdb8ad}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:40px}
+.step{position:relative;padding-top:34px}
+.step::before{content:"";position:absolute;top:10px;left:0;right:-18px;height:3px;background:#3a3630}
+.step:last-child::before{right:0}
+.step i{position:absolute;top:0;left:0;width:24px;height:24px;border-radius:50%;background:var(--gold);border:4px solid var(--black)}
+.step:last-child i{background:var(--red)}
+.step h3{font-size:18px}.step p{font-size:15px;color:#bdb8ad;margin:0}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}.step{padding:0 0 6px 40px}.step::before{top:24px;bottom:-18px;left:10px;right:auto;width:3px;height:auto}.step:last-child::before{display:none}}
+</style>
+<section id="approach"><div class="wrap">
+<div class="eyebrow">How we work</div>
+<h2>A clear route from first call to inspection day</h2>
+<p class="lead">Simple, honest and practical, with no jargon and no surprises.</p>
+<div class="steps" id="steps"></div>
+</div></section>
+
+<style>
+#quality .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:50px;align-items:start}
+.regs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.regs div{border-left:5px solid var(--gold);background:var(--tint);padding:16px 18px;border-radius:0 14px 14px 0;font-weight:700;font-size:15.5px;line-height:1.35}
+@media(max-width:900px){#quality .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.regs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="quality"><div class="wrap">
+<div>
+<div class="eyebrow">Quality and regulation</div>
+<h2>Grounded in the frameworks Ofsted uses</h2>
+<p>Every audit, policy and training session we deliver is mapped to the regulations and standards your home is inspected against, so your evidence is clear and your team understands the why behind every task.</p>
+<a class="more" href="#contact">Talk to us about your next inspection &rarr;</a>
+</div>
+<div class="regs" id="regs"></div>
+</div></section>
+
+<style>
+#founder{background:var(--tint)}
+#founder .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center}
+.badge{background:var(--black);border-radius:28px;padding:36px;color:#fff;position:relative;overflow:hidden}
+.badge::after{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;background:var(--gold);opacity:.25}
+.badge img{width:120px;background:#fff;border-radius:16px;padding:8px;margin-bottom:18px}
+.badge h3{font-size:28px;margin:0}.badge p{color:var(--goldl);font-weight:700;margin:4px 0 18px}
+.creds{display:grid;gap:10px;position:relative;z-index:1}
+.creds div{font-size:15px;border-top:1px solid #2e2b26;padding-top:10px}.creds b{color:#fff}
+@media(max-width:900px){#founder .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="founder"><div class="wrap">
+<div class="badge"><img src="logo.png" alt=""><h3>Emenaha Glory Ozioma</h3><p>Founder</p><b style="display:block;position:relative;z-index:1;margin:4px 0 10px;font-size:15px">Our trainers' qualifications</b><div class="creds" id="creds"></div></div>
+<div>
+<div class="eyebrow">Our founder and team</div>
+<h2>Founded to raise standards in children's care</h2>
+<p>Erudite Spring Consult Limited was founded by Emenaha Glory Ozioma with one aim: to help providers create safe, well-run homes where children and young people are listened to and able to thrive.</p>
+<p>Our trainers and consultants bring hands-on experience of leading Ofsted-registered children's homes, including registration visits and full inspections. They have built policy registers, health and safety systems, training matrices and record systems used across groups of homes, and include an accredited Team Teach trainer.</p>
+<p>That experience shapes every piece of work we deliver: realistic for a busy home, written in plain English and focused on what makes a difference for children.</p>
+</div>
+</div></section>
+
+<style>
+#training .wrap>div:first-child{max-width:760px}
+.tlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:34px}
+.tlist div{border-radius:22px;padding:26px;background:var(--black);color:#fff;position:relative;overflow:hidden}
+.tlist div:nth-child(2){background:var(--red)}.tlist div:nth-child(3){background:var(--gold)}
+.tlist h3{font-size:19px}.tlist p{font-size:15px;color:rgba(255,255,255,.88);margin:0}
+</style>
+<section id="training"><div class="wrap">
+<div><div class="eyebrow">Training and workshops</div>
+<h2>Training your team will remember and use</h2>
+<p class="lead">Delivered on site or online, built around your policies and your children. Every session ends with clear actions for the team.</p></div>
+<div class="tlist" id="tlist"></div>
+</div></section>
+
+<style>
+#join{background:var(--tint)}
+#join .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px}
+.role{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:14px}
+.role h3{margin-bottom:6px}.role p{font-size:15.5px;color:var(--soft);margin:0}
+.tag{display:inline-block;font-size:13px;background:var(--tint);color:var(--gold);border:1px solid var(--line);border-radius:20px;padding:3px 11px;margin:10px 6px 0 0;font-weight:700}
+.note{font-size:13px;color:var(--soft)}
+form{display:grid;gap:14px;background:var(--bg);padding:28px;border-radius:24px;border:1px solid var(--line);align-self:start}
+form h3{font-size:22px}
+label{display:grid;gap:6px;font-size:15px;font-weight:700}
+input,select,textarea{font:16px Arial,Helvetica,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+textarea{min-height:110px;resize:vertical}
+.done{display:none;background:var(--tint);border-left:5px solid var(--red);border-radius:0 12px 12px 0;padding:16px;font-size:15.5px}
+.done.show{display:block}
+@media(max-width:900px){#join .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="join"><div class="wrap">
+<div>
+<div class="eyebrow">Recruitment</div>
+<h2>Join our team of associates</h2>
+<p class="lead">We are growing a network of experienced practitioners who share our standards. Work is flexible and project-based, so it can fit around your current role.</p>
+<div id="roles"></div>
+<p class="note">Roles shown are examples; check details with us when you apply.</p>
+</div>
+<form id="joinForm" novalidate>
+<h3>Register your interest</h3>
+<label>Full name<input id="jName" autocomplete="name"></label>
+<label>Email<input id="jEmail" type="email" autocomplete="email"></label>
+<label>Role you are interested in<select id="jRole"></select></label>
+<label>Your experience<textarea id="jExp" placeholder="Your current role, qualifications and the settings you have worked in"></textarea></label>
+<button class="btn red" type="submit">Prepare my application</button>
+<div class="done" id="jDone" role="status"></div>
+</form>
+</div></section>
+
+<style>
+#contact{background:var(--black);color:#fff}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px}
+#contact .lead{color:#bdb8ad}
+.cinfo{display:grid;gap:16px;margin-top:26px}
+.cinfo div{display:flex;gap:14px;align-items:flex-start;font-size:16.5px}
+.cinfo i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-style:normal;font-size:19px}
+.cinfo b{display:block;color:var(--goldl);font-size:14px}
+#contact form{background:#fff;color:#141414;border-color:#fff}
+#contact form input,#contact form select,#contact form textarea{background:#fff;color:#141414;border-color:#ddd6c8}
+#contact .done{background:#f7f4ee;color:#141414}
+@media(max-width:900px){#contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact"><div class="wrap">
+<div>
+<div class="eyebrow">Contact us</div>
+<h2>Arrange a free 30-minute consultation</h2>
+<p class="lead">Tell us where your home is now and where you want it to be. We will come back to you within two working days with honest advice and a clear proposal, with fixed fees for set projects and a day rate for ongoing support.</p>
+<div class="cinfo">
+<div><i>&#9993;</i><span><b>Email</b><a href="mailto:operations@eruditespring.info">operations@eruditespring.info</a></span></div>
+<div><i>&#9742;</i><span><b>Phone</b><a href="tel:+447454625298">07454 625298</a></span></div>
+<div><i>&#8962;</i><span><b>Office</b>Unit 211, Waterhouse Business Centre, 2 Cromar Way, Chelmsford, CM1 2QE</span></div>
+</div>
+</div>
+<form id="enqForm" novalidate>
+<h3>Send us an enquiry</h3>
+<label>Your name<input id="eName" autocomplete="name"></label>
+<label>Organisation<input id="eOrg" autocomplete="organization"></label>
+<label>Email<input id="eEmail" type="email" autocomplete="email"></label>
+<label>Phone<input id="ePhone" type="tel" autocomplete="tel"></label>
+<label>What do you need help with?<select id="eNeed"></select></label>
+<label>Tell us a little more<textarea id="eMsg" placeholder="For example, number of homes, last inspection, timescales"></textarea></label>
+<button class="btn red" type="submit">Prepare my enquiry</button>
+<div class="done" id="eDone" role="status"></div>
+</form>
+</div></section>
+
+<style>
+footer{background:#070708;color:#a9a59c;font-size:14.5px;padding:54px 0 26px}
+footer .cols{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:30px}
+footer img{width:110px;background:#fff;border-radius:14px;padding:8px;margin-bottom:12px}
+footer h4{color:#fff;margin:0 0 12px;font-size:16px}
+footer a{display:block;text-decoration:none;padding:3px 0}footer a:hover{color:#fff}
+footer .base{border-top:1px solid #222;margin-top:36px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
+@media(max-width:820px){footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){footer .cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer><div class="wrap">
+<div class="cols">
+<div><img src="logo.png" alt="Erudite Spring Consult Limited"><p style="margin:0">Expert compliance, leadership and training support for children's homes and supported accommodation providers.</p></div>
+<div><h4>Quick links</h4><a href="#about">About us</a><a href="#services">Our services</a><a href="#approach">How we work</a><a href="#founder">Our team</a><a href="#join">Recruitment</a></div>
+<div><h4>Services</h4><span id="fSvc"></span></div>
+<div><h4>Contact</h4><span>Unit 211, Waterhouse Business Centre, 2 Cromar Way, Chelmsford, CM1 2QE</span><a href="tel:+447454625298">07454 625298</a><a href="mailto:operations@eruditespring.info">operations@eruditespring.info</a></div>
+</div>
+<div class="base"><span>&copy; <span id="yr"></span> Erudite Spring Consult Limited. Registered in England and Wales.</span><span>Chelmsford, Essex</span></div>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const W='#fff';
+const ico={
+app:`<rect x="14" y="6" width="34" height="48" rx="4" fill="none" stroke="${W}" stroke-width="4"/><path d="M22 20h18M22 29h18M22 38h10" stroke="${W}" stroke-width="4" stroke-linecap="round"/><circle cx="46" cy="46" r="11" fill="#ff3131" stroke="${W}" stroke-width="3"/><path d="M41 46l4 4 7-7" stroke="${W}" stroke-width="3" fill="none" stroke-linecap="round"/>`,
+search:`<circle cx="27" cy="27" r="16" fill="none" stroke="${W}" stroke-width="5"/><path d="M39 39l14 14" stroke="${W}" stroke-width="6" stroke-linecap="round"/>`,
+eye:`<path d="M4 31c8-14 18-21 27-21s19 7 27 21c-8 14-18 21-27 21S12 45 4 31z" fill="none" stroke="${W}" stroke-width="4"/><circle cx="31" cy="31" r="9" fill="${W}"/>`,
+org:`<rect x="23" y="6" width="16" height="12" rx="2" fill="${W}"/><rect x="6" y="42" width="16" height="12" rx="2" fill="${W}"/><rect x="23" y="42" width="16" height="12" rx="2" fill="${W}"/><rect x="40" y="42" width="16" height="12" rx="2" fill="${W}"/><path d="M31 18v12M14 42v-8h34v8M31 30v12" stroke="${W}" stroke-width="3" fill="none"/>`,
+check:`<rect x="8" y="8" width="46" height="46" rx="10" fill="none" stroke="${W}" stroke-width="4"/><path d="M18 31l9 9 17-18" stroke="${W}" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+doc:`<path d="M14 6h24l12 12v38H14z" fill="none" stroke="${W}" stroke-width="4" stroke-linejoin="round"/><path d="M22 28h20M22 36h20M22 44h12" stroke="${W}" stroke-width="4" stroke-linecap="round"/>`,
+folder:`<path d="M6 16h18l5 6h27v30H6z" fill="none" stroke="${W}" stroke-width="4" stroke-linejoin="round"/><path d="M16 36h30" stroke="${W}" stroke-width="4" stroke-linecap="round"/>`,
+lead:`<circle cx="22" cy="20" r="9" fill="none" stroke="${W}" stroke-width="4"/><circle cx="42" cy="24" r="7" fill="none" stroke="${W}" stroke-width="4"/><path d="M6 52c1-12 7-18 16-18s15 6 16 18M36 52c1-8 4-13 8-13s9 5 10 13" fill="none" stroke="${W}" stroke-width="4" stroke-linecap="round"/>`,
+heart:`<path d="M31 52S8 38 8 22c0-8 6-13 12-13 5 0 9 3 11 7 2-4 6-7 11-7 6 0 12 5 12 13 0 16-23 30-23 30z" fill="#ff3131"/>`,
+people:`<circle cx="20" cy="18" r="8" fill="#b26b01"/><circle cx="42" cy="18" r="8" fill="#141414"/><path d="M6 50c0-12 6-18 14-18s14 6 14 18zM28 50c0-12 6-18 14-18s14 6 14 18z" fill="#b26b01"/>`,
+shield:`<path d="M31 6l22 8v14c0 14-10 23-22 28C19 51 9 42 9 28V14z" fill="#141414"/><path d="M21 30l7 7 13-14" stroke="#ff3131" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`};
+$('strip').innerHTML=[['8','Ofsted inspections and registration visits'],['Level 5','Leadership and Management for Residential Childcare'],['Team Teach','Accredited trainer'],['3 counties','Essex, London and Kent']].map(s=>`<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+$('tiles').innerHTML=[['heart','Child-centred in everything we do'],['people','Led by serving care professionals'],['shield','Safe, compliant and inspection ready']].map(t=>`<div><svg viewBox="0 0 62 62" aria-hidden="true">${ico[t[0]]}</svg><b>${t[1]}</b></div>`).join('');
+const svc=[
+['app','Children\'s home applications and registration','Complete support with your Ofsted application to register a children\'s home: provider and manager applications, Statement of Purpose, location risk assessment, policies, staffing plans and preparing for the registration visit and fit person interviews.'],
+['search','Ofsted inspection readiness','Mock inspections, unannounced spot checks and file reviews against the Social Care Common Inspection Framework, with a prioritised action plan your team can follow.'],
+['eye','Regulation 44 independent visits','Monthly independent person visits: speaking with children, staff and professionals, checking records and the premises, and providing a clear written report with recommendations, ready to send to Ofsted.'],
+['org','Operations manager support','Experienced operations management on an interim, part-time or project basis: overseeing several homes, supporting Registered Managers, monitoring quality and reporting to directors and the Responsible Individual.'],
+['check','Auditing and quality assurance','Monthly or quarterly audits of children\'s records, care plans, risk assessments, staff files, safer recruitment, medication and health and safety, with a scored report. Support with your Regulation 45 quality of care review.'],
+['doc','Policies and procedures','Complete policy sets written for your setting and aligned to the Children\'s Homes (England) Regulations 2015 and the Quality Standards, or existing policies reviewed and rebranded.'],
+['folder','Templates and record systems','Branded templates for incident reports, supervisions, spot checks and staff meetings, plus well-organised digital folders so evidence is easy to find on inspection day.'],
+['lead','Leadership and supervision','Supervision frameworks for Nominated Individuals and Registered Managers, coaching for new managers and support for Responsible Individuals.']];
+$('cards').innerHTML=svc.map((s,i)=>`<div class="card"><div class="top t${i%3}"><svg viewBox="0 0 62 62" aria-hidden="true">${ico[s[0]]}</svg></div><div class="body"><h3>${s[1]}</h3><p>${s[2]}</p><a href="#contact">Enquire &rarr;</a></div></div>`).join('');
+$('commit').innerHTML=['Advice grounded in day-to-day practice in children\'s homes','Plain English documents your team will actually read','Honest findings, prioritised by risk to children','Fixed, transparent fees agreed before work starts','Confidentiality and professionalism at every stage'].map(x=>`<li>${x}</li>`).join('');
+$('whoSup').innerHTML=['New providers opening their first children\'s home','Established homes preparing for inspection','Providers working to improve an Ofsted judgement','Supported accommodation services for 16 and 17 year olds','Registered Managers and Responsible Individuals who want an independent view'].map(x=>`<li>${x}</li>`).join('');
+$('steps').innerHTML=[['Free consultation','A 30-minute call to understand your home, your last inspection and your priorities.'],['Visit and review','On-site or remote spot checks of records, files and practice, talking to leaders and staff.'],['Clear action plan','A short report with findings ranked by risk, owners and deadlines.'],['Hands-on support','We write the documents, set up the systems and train your team alongside you.'],['Inspection ready','A final check and briefing so leaders and staff go into inspection calm and confident.']].map(s=>`<div class="step"><i></i><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+$('regs').innerHTML=['The Children\'s Homes (England) Regulations 2015','The Quality Standards and the Guide to the Regulations','Social Care Common Inspection Framework (SCCIF)','Supported Accommodation Regulations and National Standards','Working Together to Safeguard Children','Regulation 40, 44 and 45 requirements'].map(r=>`<div>${r}</div>`).join('');
+$('creds').innerHTML=[['Registered Manager experience','Leading Ofsted-registered children\'s homes'],['Level 5 Diploma','Leadership and Management for Residential Childcare'],['Level 3 Diploma','Children and Young People\'s Workforce'],['Team Teach Trainer','Positive behaviour support and de-escalation'],['DDP Level One','Dyadic Developmental Practice'],['MSc International Business and Management','University of Bradford']].map(c=>`<div><b>${c[0]}</b><br>${c[1]}</div>`).join('');
+$('tlist').innerHTML=[['Getting ready for Ofsted','What inspectors look for, how to talk about your practice and how to evidence impact for children.'],['Report writing and recording','Daily logs, incident reports and key work that are accurate, child-centred and clear.'],['Positive behaviour support','De-escalation, reflection and restorative practice, delivered by an accredited Team Teach trainer.'],['Regulations made practical','The Children\'s Homes Regulations and Quality Standards explained for owners, managers and new staff.']].map(t=>`<div><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join('');
+const roles=[
+['Regulation 44 independent visitor','Experienced residential childcare practitioners, independent of the homes they visit, to carry out monthly visits and write clear, child-focused reports.',['Monthly visits','Essex, London and Kent']],
+['Associate operations manager','Senior leaders with multi-home experience to provide interim or part-time operational oversight for providers.',['Interim or part-time','Hybrid']],
+['Associate compliance consultant','Experienced Registered Managers or Responsible Individuals to carry out audits, spot checks and mock inspections.',['Freelance','Essex, London and Kent']],
+['Associate trainer','Skilled trainers in safeguarding, recording or behaviour support to deliver workshops to care teams.',['Session-based','On site or online']]];
+$('roles').innerHTML=roles.map(r=>`<div class="role"><h3>${r[0]}</h3><p>${r[1]}</p>${r[2].map(t=>`<span class="tag">${t}</span>`).join('')}</div>`).join('');
+$('jRole').innerHTML=roles.map(r=>`<option>${r[0]}</option>`).join('')+'<option>Something else</option>';
+$('eNeed').innerHTML=svc.map(s=>`<option>${s[1]}</option>`).join('')+'<option>Training and workshops</option><option>Something else</option>';
+$('fSvc').innerHTML=svc.slice(0,5).map(s=>`<a href="#services">${s[1]}</a>`).join('');
+const v=id=>$(id).value.trim();
+const okEmail=e=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e);
+function finish(box,subject,body,name,email){
+  if(!v(name)||!v(email)){box.className='done show';box.textContent='Please add your name and email address.';return}
+  if(!okEmail(v(email))){box.className='done show';box.textContent='Please check your email address.';return}
+  const mail='mailto:operations@eruditespring.info?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  box.className='done show';
+  box.innerHTML='Your message is ready. <a href="'+esc(mail)+'"><b>Open it in your email app</b></a>, or copy it and send it to operations@eruditespring.info.<br><button type="button" class="btn line" style="min-height:40px;margin-top:10px">Copy message</button>';
+  box.querySelector('button').onclick=async e=>{try{await navigator.clipboard.writeText(body);e.target.textContent='Copied'}catch(x){e.target.textContent='Copy not available'}};
+}
+$('enqForm').addEventListener('submit',e=>{e.preventDefault();
+  finish($('eDone'),'Consultation enquiry: '+v('eNeed'),`Name: ${v('eName')}\nOrganisation: ${v('eOrg')}\nEmail: ${v('eEmail')}\nPhone: ${v('ePhone')}\nNeed: ${v('eNeed')}\n\n${v('eMsg')}`,'eName','eEmail');});
+$('joinForm').addEventListener('submit',e=>{e.preventDefault();
+  finish($('jDone'),'Associate application: '+v('jRole'),`Name: ${v('jName')}\nEmail: ${v('jEmail')}\nRole: ${v('jRole')}\n\nExperience:\n${v('jExp')}`,'jName','jEmail');});
+$('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
